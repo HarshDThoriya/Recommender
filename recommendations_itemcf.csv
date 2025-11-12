@@ -1,0 +1,21 @@
+rank,title,movieId,pred_score
+1,"Usual Suspects, The (1995)",50,5.000000
+2,Goodfellas (1990),1213,5.000000
+3,Full Metal Jacket (1987),1222,5.000000
+4,Psycho (1960),1219,5.000000
+5,"Clockwork Orange, A (1971)",1206,5.000000
+6,Apocalypse Now (1979),1208,5.000000
+7,"Princess Bride, The (1987)",1197,5.000000
+8,One Flew Over the Cuckoo's Nest (1975),1193,5.000000
+9,"Big Lebowski, The (1998)",1732,5.000000
+10,"Shining, The (1980)",1258,5.000000
+11,L.A. Confidential (1997),1617,5.000000
+12,Ferris Bueller's Day Off (1986),2918,5.000000
+13,Monty Python and the Holy Grail (1975),1136,5.000000
+14,Schindler's List (1993),527,5.000000
+15,Casablanca (1942),912,5.000000
+16,Scarface (1983),4262,5.000000
+17,Trainspotting (1996),778,5.000000
+18,Fargo (1996),608,5.000000
+19,Taxi Driver (1976),111,5.000000
+20,2001: A Space Odyssey (1968),924,5.000000

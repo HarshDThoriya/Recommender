@@ -1,0 +1,11 @@
+rank,title,movieId,pred_score
+1,"Matrix, The (1999)",2571,4.751121
+2,"Godfather, The (1972)",858,4.500000
+3,Arrival (2016),164179,4.291397
+4,"Social Network, The (2010)",80463,4.290538
+5,"Dark Knight, The (2008)",58559,4.261817
+6,Blade Runner 2049 (2017),176371,4.000000
+7,Mad Max: Fury Road (2015),122882,4.000000
+8,Parasite (1982),2256,0.000000
+9,Spirit Camp (2009),95633,0.000000
+10,Whiplash (2014),112552,0.000000
